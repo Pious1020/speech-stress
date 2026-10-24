@@ -1,0 +1,3 @@
+numpy>=1.26,<3
+# Optional export dependency. Not needed for the native app or NumPy training.
+coremltools>=8,<10
