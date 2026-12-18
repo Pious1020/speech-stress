@@ -1,0 +1,57 @@
+Building for production...
+[0/11] Write sources
+[3/11] /Users/piousvir/Developer/work_4/.build-tests/arm64-apple-macosx/release/SpeechStressPackageTests.derived/runner.swift
+[4/11] Write sources
+[6/11] Write swift-version--58304C5D6DBC2206.txt
+[8/12] Compiling SpeechStressCore AudioAnalysis.swift
+[9/14] Compiling SpeechStressCoreTests AdversarialTests.swift
+[10/14] Compiling SpeechStressApp App.swift
+[10/14] Write Objects.LinkFileList
+[11/14] Linking SpeechStress
+[13/15] Compiling NativePipelineTests NativeTests.swift
+[14/16] Compiling SpeechStressPackageTests runner.swift
+[14/16] Write Objects.LinkFileList
+[15/16] Linking SpeechStressPackageTests
+Build complete! (18.20s)
+Test Suite 'Selected tests' started at 2026-10-26 16:25:26.488.
+Test Suite 'SpeechStressPackageTests.xctest' started at 2026-10-26 16:25:26.489.
+Test Suite 'AdversarialTests' started at 2026-10-26 16:25:26.489.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testCameraReanalysisInvalidatesFittedModels]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:43: error: -[SpeechStressCoreTests.AdversarialTests testCameraReanalysisInvalidatesFittedModels] : XCTAssertNotNil failed
+Test Case '-[SpeechStressCoreTests.AdversarialTests testCameraReanalysisInvalidatesFittedModels]' failed (0.174 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testConcurrentSavesReopenAndCorruptionFailExplicitly]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testConcurrentSavesReopenAndCorruptionFailExplicitly]' passed (0.479 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testDuplicateEstimatesInsideOneBatchAreIdempotent]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:55: error: -[SpeechStressCoreTests.AdversarialTests testDuplicateEstimatesInsideOneBatchAreIdempotent] : XCTAssertEqual failed: ("2") is not equal to ("1")
+Test Case '-[SpeechStressCoreTests.AdversarialTests testDuplicateEstimatesInsideOneBatchAreIdempotent]' failed (0.007 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMalformedModelDoesNotProducePlausiblePrediction]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:61: error: -[SpeechStressCoreTests.AdversarialTests testMalformedModelDoesNotProducePlausiblePrediction] : XCTAssertNil failed: "0.0"
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:63: error: -[SpeechStressCoreTests.AdversarialTests testMalformedModelDoesNotProducePlausiblePrediction] : XCTAssertNil failed: "0.0"
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMalformedModelDoesNotProducePlausiblePrediction]' failed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMissingAudioSpanDoesNotBecomeOneCompletedPause]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:20: error: -[SpeechStressCoreTests.AdversarialTests testMissingAudioSpanDoesNotBecomeOneCompletedPause] : XCTAssertEqual failed: ("Optional(2.0)") is not equal to ("Optional(0.0)")
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:21: error: -[SpeechStressCoreTests.AdversarialTests testMissingAudioSpanDoesNotBecomeOneCompletedPause] : XCTAssertEqual failed: ("Optional(30.0)") is not equal to ("Optional(0.0)")
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMissingAudioSpanDoesNotBecomeOneCompletedPause]' failed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testNonfiniteWaveformFramesBecomeUnusableMissingPitch]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:29: error: -[SpeechStressCoreTests.AdversarialTests testNonfiniteWaveformFramesBecomeUnusableMissingPitch] : XCTAssertTrue failed
+Test Case '-[SpeechStressCoreTests.AdversarialTests testNonfiniteWaveformFramesBecomeUnusableMissingPitch]' failed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testOneHourObservationsHaveBoundedFiniteSummaries]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testOneHourObservationsHaveBoundedFiniteSummaries]' passed (0.621 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRandomIntervalPartitionsConserveCoverageAndSpeech]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRandomIntervalPartitionsConserveCoverageAndSpeech]' passed (0.002 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRejectedAndManualEventsDoNotBecomeAutomaticConfirmedDisruptions]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRejectedAndManualEventsDoNotBecomeAutomaticConfirmedDisruptions]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testShortRepeatedWaveformIsNotSkippedByLongWindowAssumption]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:12: error: -[SpeechStressCoreTests.AdversarialTests testShortRepeatedWaveformIsNotSkippedByLongWindowAssumption] : XCTAssertTrue failed
+Test Case '-[SpeechStressCoreTests.AdversarialTests testShortRepeatedWaveformIsNotSkippedByLongWindowAssumption]' failed (0.002 seconds).
+Test Suite 'AdversarialTests' failed at 2026-10-26 16:25:27.778.
+	 Executed 10 tests, with 8 failures (0 unexpected) in 1.288 (1.289) seconds
+Test Suite 'SpeechStressPackageTests.xctest' failed at 2026-10-26 16:25:27.778.
+	 Executed 10 tests, with 8 failures (0 unexpected) in 1.288 (1.289) seconds
+Test Suite 'Selected tests' failed at 2026-10-26 16:25:27.778.
+	 Executed 10 tests, with 8 failures (0 unexpected) in 1.288 (1.290) seconds
+STRESS one-hour observations: 180000 frames, 1439 events, 0.6197060346603394 seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􁁛  Test run with 0 tests in 0 suites passed after 0.001 seconds.

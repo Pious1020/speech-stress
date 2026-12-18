@@ -1,0 +1,159 @@
+[0/1] Planning build
+Building for production...
+[0/3] Write swift-version--58304C5D6DBC2206.txt
+Build complete! (0.14s)
+Test Suite 'All tests' started at 2026-10-26 16:49:45.658.
+Test Suite 'SpeechStressPackageTests.xctest' started at 2026-10-26 16:49:45.658.
+Test Suite 'AdversarialNativeTests' started at 2026-10-26 16:49:45.658.
+Test Case '-[NativePipelineTests.AdversarialNativeTests testAudioFormatMatrixAndTwentySecondChunkBoundary]' started.
+2026-10-26 16:49:45.746 xctest[55257:29303516] Audio files cannot be non-interleaved. Ignoring setting AVLinearPCMIsNonInterleaved YES.
+2026-10-26 16:49:45.827 xctest[55257:29303517] Audio files cannot be non-interleaved. Ignoring setting AVLinearPCMIsNonInterleaved YES.
+Test Case '-[NativePipelineTests.AdversarialNativeTests testAudioFormatMatrixAndTwentySecondChunkBoundary]' passed (0.175 seconds).
+Test Case '-[NativePipelineTests.AdversarialNativeTests testCancellationAndReviewedAnnotationPreservation]' started.
+Test Case '-[NativePipelineTests.AdversarialNativeTests testCancellationAndReviewedAnnotationPreservation]' passed (0.014 seconds).
+Test Case '-[NativePipelineTests.AdversarialNativeTests testMissingCorruptAndTruncatedMediaFailWithoutFabricatedObservations]' started.
+Test Case '-[NativePipelineTests.AdversarialNativeTests testMissingCorruptAndTruncatedMediaFailWithoutFabricatedObservations]' passed (0.004 seconds).
+Test Case '-[NativePipelineTests.AdversarialNativeTests testOptionalCoreMLRejectsMalformedMetadataAndCorruptModel]' started.
+Test Case '-[NativePipelineTests.AdversarialNativeTests testOptionalCoreMLRejectsMalformedMetadataAndCorruptModel]' passed (0.013 seconds).
+Test Case '-[NativePipelineTests.AdversarialNativeTests testRealRecordingSnapshotReanalysisAndReadiness]' started.
+2026-10-26 16:49:46.484 xctest[55257:29303536] FBBA: creating VNFaceBBoxAligner from VNFaceDetectorRevision2: VNFaceDetectorRevision2
+Test Case '-[NativePipelineTests.AdversarialNativeTests testRealRecordingSnapshotReanalysisAndReadiness]' passed (6.764 seconds).
+Test Suite 'AdversarialNativeTests' passed at 2026-10-26 16:49:52.629.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 6.970 (6.971) seconds
+Test Suite 'AdversarialTests' started at 2026-10-26 16:49:52.629.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testCameraReanalysisInvalidatesFittedModels]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testCameraReanalysisInvalidatesFittedModels]' passed (0.010 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testClipFeaturesCannotDependOnSurroundingRecordingSpeechMask]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testClipFeaturesCannotDependOnSurroundingRecordingSpeechMask]' passed (0.003 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testConcurrentSavesReopenAndCorruptionFailExplicitly]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testConcurrentSavesReopenAndCorruptionFailExplicitly]' passed (0.542 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testDuplicateEstimatesInsideOneBatchAreIdempotent]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testDuplicateEstimatesInsideOneBatchAreIdempotent]' passed (0.005 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testInvalidSolverRatesAndReadinessSettingsAreRejected]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testInvalidSolverRatesAndReadinessSettingsAreRejected]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMalformedModelDoesNotProducePlausiblePrediction]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMalformedModelDoesNotProducePlausiblePrediction]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMissingAudioSpanDoesNotBecomeOneCompletedPause]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testMissingAudioSpanDoesNotBecomeOneCompletedPause]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testNonfiniteWaveformFramesBecomeUnusableMissingPitch]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testNonfiniteWaveformFramesBecomeUnusableMissingPitch]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testOneHourObservationsHaveBoundedFiniteSummaries]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testOneHourObservationsHaveBoundedFiniteSummaries]' passed (0.699 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testPitchSweepIncludesDeclaredLowerAndUpperBoundaries]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testPitchSweepIncludesDeclaredLowerAndUpperBoundaries]' passed (0.027 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRandomIntervalPartitionsConserveCoverageAndSpeech]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRandomIntervalPartitionsConserveCoverageAndSpeech]' passed (0.003 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRejectedAndManualEventsDoNotBecomeAutomaticConfirmedDisruptions]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testRejectedAndManualEventsDoNotBecomeAutomaticConfirmedDisruptions]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testShortRepeatedWaveformIsNotSkippedByLongWindowAssumption]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testShortRepeatedWaveformIsNotSkippedByLongWindowAssumption]' passed (0.003 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testUnsafeStoredMediaPathCannotEscapeMediaDirectory]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testUnsafeStoredMediaPathCannotEscapeMediaDirectory]' passed (0.005 seconds).
+Test Case '-[SpeechStressCoreTests.AdversarialTests testWriteFailureRollsBackEntireEstimateBatch]' started.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testWriteFailureRollsBackEntireEstimateBatch]' passed (0.006 seconds).
+Test Suite 'AdversarialTests' passed at 2026-10-26 16:49:53.934.
+	 Executed 15 tests, with 0 failures (0 unexpected) in 1.304 (1.305) seconds
+Test Suite 'AlignmentTests' started at 2026-10-26 16:49:53.934.
+Test Case '-[SpeechStressCoreTests.AlignmentTests testMissingAudioCameraAndBadQualityStayMissing]' started.
+Test Case '-[SpeechStressCoreTests.AlignmentTests testMissingAudioCameraAndBadQualityStayMissing]' passed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.AlignmentTests testObservationCrossingWindowBoundaryIsWeighted]' started.
+Test Case '-[SpeechStressCoreTests.AlignmentTests testObservationCrossingWindowBoundaryIsWeighted]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AlignmentTests testRatesUseSpeakingTimeAndAnnotationCorrection]' started.
+Test Case '-[SpeechStressCoreTests.AlignmentTests testRatesUseSpeakingTimeAndAnnotationCorrection]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AlignmentTests testRatingBoundsScopeAndNoDuplicateWholeSessionLabels]' started.
+Test Case '-[SpeechStressCoreTests.AlignmentTests testRatingBoundsScopeAndNoDuplicateWholeSessionLabels]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AlignmentTests testWeightedAggregation]' started.
+Test Case '-[SpeechStressCoreTests.AlignmentTests testWeightedAggregation]' passed (0.000 seconds).
+Test Suite 'AlignmentTests' passed at 2026-10-26 16:49:53.936.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'AppWorkflowTests' started at 2026-10-26 16:49:53.936.
+Test Case '-[NativePipelineTests.AppWorkflowTests testCoordinatorLoadsTrainsPredictsCorrectsRetrainsAndDeletesInIsolatedStore]' started.
+Test Case '-[NativePipelineTests.AppWorkflowTests testCoordinatorLoadsTrainsPredictsCorrectsRetrainsAndDeletesInIsolatedStore]' passed (0.329 seconds).
+Test Suite 'AppWorkflowTests' passed at 2026-10-26 16:49:54.264.
+	 Executed 1 test, with 0 failures (0 unexpected) in 0.329 (0.329) seconds
+Test Suite 'AudioTests' started at 2026-10-26 16:49:54.264.
+Test Case '-[SpeechStressCoreTests.AudioTests testLoudBroadbandNoiseIsFlaggedAsQualityIssue]' started.
+Test Case '-[SpeechStressCoreTests.AudioTests testLoudBroadbandNoiseIsFlaggedAsQualityIssue]' passed (0.003 seconds).
+Test Case '-[SpeechStressCoreTests.AudioTests testOverlapDeduplicationKeepsDistinctLabels]' started.
+Test Case '-[SpeechStressCoreTests.AudioTests testOverlapDeduplicationKeepsDistinctLabels]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AudioTests testRealWaveformPitchSustainedVoiceAndPause]' started.
+Test Case '-[SpeechStressCoreTests.AudioTests testRealWaveformPitchSustainedVoiceAndPause]' passed (0.012 seconds).
+Test Case '-[SpeechStressCoreTests.AudioTests testRepeatedChirpWaveformProducesSpectralCandidate]' started.
+Test Case '-[SpeechStressCoreTests.AudioTests testRepeatedChirpWaveformProducesSpectralCandidate]' passed (0.003 seconds).
+Test Case '-[SpeechStressCoreTests.AudioTests testResamplingKeepsDurationAndSamples]' started.
+Test Case '-[SpeechStressCoreTests.AudioTests testResamplingKeepsDurationAndSamples]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.AudioTests testSilenceHasNoInventedPitchEventsOrRates]' started.
+Test Case '-[SpeechStressCoreTests.AudioTests testSilenceHasNoInventedPitchEventsOrRates]' passed (0.002 seconds).
+Test Suite 'AudioTests' passed at 2026-10-26 16:49:54.285.
+	 Executed 6 tests, with 0 failures (0 unexpected) in 0.021 (0.021) seconds
+Test Suite 'ModelStressTests' started at 2026-10-26 16:49:54.285.
+Test Case '-[SpeechStressCoreTests.ModelStressTests testHeldOutLabelsAndFeaturesNeverChangeFitAcrossTenSeeds]' started.
+Test Case '-[SpeechStressCoreTests.ModelStressTests testHeldOutLabelsAndFeaturesNeverChangeFitAcrossTenSeeds]' passed (0.011 seconds).
+Test Case '-[SpeechStressCoreTests.ModelStressTests testModelBenchmarksAcrossSignalNoiseDriftConstantAndCamera]' started.
+Test Case '-[SpeechStressCoreTests.ModelStressTests testModelBenchmarksAcrossSignalNoiseDriftConstantAndCamera]' passed (0.116 seconds).
+Test Case '-[SpeechStressCoreTests.ModelStressTests testUnratedSessionsAndMissingQualityCannotBecomeLabels]' started.
+Test Case '-[SpeechStressCoreTests.ModelStressTests testUnratedSessionsAndMissingQualityCannotBecomeLabels]' passed (0.001 seconds).
+Test Suite 'ModelStressTests' passed at 2026-10-26 16:49:54.414.
+	 Executed 3 tests, with 0 failures (0 unexpected) in 0.128 (0.129) seconds
+Test Suite 'ModelTests' started at 2026-10-26 16:49:54.414.
+Test Case '-[SpeechStressCoreTests.ModelTests testCameraComparisonUsesMatchedGroupsAndMissingFramesStayMissing]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testCameraComparisonUsesMatchedGroupsAndMissingFramesStayMissing]' passed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.ModelTests testGaussianSolveAndConstantFeatures]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testGaussianSolveAndConstantFeatures]' passed (0.000 seconds).
+Test Case '-[SpeechStressCoreTests.ModelTests testHeldOutValuesCannotChangeTrainingScalerOrWeights]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testHeldOutValuesCannotChangeTrainingScalerOrWeights]' passed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.ModelTests testInsufficientUniformAndUnpredictiveDataGateEstimates]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testInsufficientUniformAndUnpredictiveDataGateEstimates]' passed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.ModelTests testIntervalTargetsUseTheirActualBoundsAndSeparateModel]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testIntervalTargetsUseTheirActualBoundsAndSeparateModel]' passed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.ModelTests testRetrainingCreatesDistinctVersions]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testRetrainingCreatesDistinctVersions]' passed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.ModelTests testRidgeLifecycleHeldOutIsolationScalerAndSerialization]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testRidgeLifecycleHeldOutIsolationScalerAndSerialization]' passed (0.001 seconds).
+Test Case '-[SpeechStressCoreTests.ModelTests testWholeSessionTargetsAreNotExpandedIntoWindows]' started.
+Test Case '-[SpeechStressCoreTests.ModelTests testWholeSessionTargetsAreNotExpandedIntoWindows]' passed (0.000 seconds).
+Test Suite 'ModelTests' passed at 2026-10-26 16:49:54.420.
+	 Executed 8 tests, with 0 failures (0 unexpected) in 0.006 (0.006) seconds
+Test Suite 'NativeTests' started at 2026-10-26 16:49:54.420.
+Test Case '-[NativePipelineTests.NativeTests testNativeAppKitPlayerCanBeCreated]' started.
+Test Case '-[NativePipelineTests.NativeTests testNativeAppKitPlayerCanBeCreated]' passed (0.017 seconds).
+Test Case '-[NativePipelineTests.NativeTests testPermissionsCanBeInspectedWithoutRequestingSensorAccess]' started.
+Test Case '-[NativePipelineTests.NativeTests testPermissionsCanBeInspectedWithoutRequestingSensorAccess]' passed (0.028 seconds).
+Test Case '-[NativePipelineTests.NativeTests testRealAudioDecodeResamplingAnalysisAndReviewedWAVExport]' started.
+Test Case '-[NativePipelineTests.NativeTests testRealAudioDecodeResamplingAnalysisAndReviewedWAVExport]' passed (0.055 seconds).
+Test Case '-[NativePipelineTests.NativeTests testSynchronizedMovieDecodeCameraSamplingAndMissingFaceCoverage]' started.
+Test Case '-[NativePipelineTests.NativeTests testSynchronizedMovieDecodeCameraSamplingAndMissingFaceCoverage]' passed (0.329 seconds).
+Test Case '-[NativePipelineTests.NativeTests testVisionNoFaceIsMissingRatherThanZeroGeometry]' started.
+Test Case '-[NativePipelineTests.NativeTests testVisionNoFaceIsMissingRatherThanZeroGeometry]' passed (0.003 seconds).
+Test Suite 'NativeTests' passed at 2026-10-26 16:49:54.853.
+	 Executed 5 tests, with 0 failures (0 unexpected) in 0.432 (0.433) seconds
+Test Suite 'PersistenceTests' started at 2026-10-26 16:49:54.853.
+Test Case '-[SpeechStressCoreTests.PersistenceTests testArchiveUnitsProvenanceMissingValuesAndCSVQuoting]' started.
+Test Case '-[SpeechStressCoreTests.PersistenceTests testArchiveUnitsProvenanceMissingValuesAndCSVQuoting]' passed (0.004 seconds).
+Test Case '-[SpeechStressCoreTests.PersistenceTests testInterruptedSessionRecoveryAndRetention]' started.
+Test Case '-[SpeechStressCoreTests.PersistenceTests testInterruptedSessionRecoveryAndRetention]' passed (0.006 seconds).
+Test Case '-[SpeechStressCoreTests.PersistenceTests testNewerSchemaIsRefusedWithoutErasingData]' started.
+Test Case '-[SpeechStressCoreTests.PersistenceTests testNewerSchemaIsRefusedWithoutErasingData]' passed (0.005 seconds).
+Test Case '-[SpeechStressCoreTests.PersistenceTests testRoundTripCorrectionsInvalidationDeletionAndVersionedEstimates]' started.
+Test Case '-[SpeechStressCoreTests.PersistenceTests testRoundTripCorrectionsInvalidationDeletionAndVersionedEstimates]' passed (0.057 seconds).
+Test Suite 'PersistenceTests' passed at 2026-10-26 16:49:54.925.
+	 Executed 4 tests, with 0 failures (0 unexpected) in 0.071 (0.072) seconds
+Test Suite 'SpeechStressPackageTests.xctest' passed at 2026-10-26 16:49:54.925.
+	 Executed 52 tests, with 0 failures (0 unexpected) in 9.262 (9.267) seconds
+Test Suite 'All tests' passed at 2026-10-26 16:49:54.925.
+	 Executed 52 tests, with 0 failures (0 unexpected) in 9.262 (9.267) seconds
+REAL_AUDIT [{"audio_coverage":0.99801628018332877,"audio_frames":7295,"camera":true,"candidates":25,"duration_s":146.19,"face_coverage":0.98501949517750875,"face_frames":731,"ratings_preserved":1},{"audio_coverage":0.99397590361445665,"audio_frames":220,"camera":false,"candidates":2,"duration_s":4.4266666666666667,"face_coverage":null,"face_frames":0,"ratings_preserved":0}]
+STRESS one-hour observations: 180000 frames, 1439 events, 0.6981329917907715 seconds
+MODEL_BENCH linear: enabled 10/10, MAE 0.35580472067958907, constant MAE 2.0636673799416254
+MODEL_BENCH unrelated: enabled 1/10, MAE 2.2415529039739046, constant MAE 2.2017083092272376
+MODEL_BENCH later_drift: enabled 0/10, MAE 3.879896901821316, constant MAE 2.1923034300590354
+MODEL_BENCH constant: enabled 0/10, MAE 0.0, constant MAE 0.0
+MODEL_BENCH camera_informative: enabled 10/10, MAE 0.35580472067959024, constant MAE 2.063667379941625
+MODEL_BENCH camera_redundant: enabled 10/10, MAE 0.35580472067958907, constant MAE 2.063667379941626
+MODEL_BENCH step: enabled 10/10, MAE 1.6703616055126134, constant MAE 3.9166666666666665
+MODEL_BENCH nonlinear: enabled 0/10, MAE 2.514912175597451, constant MAE 2.4843370741008597
+Live sensor authorization: microphone=3, camera=0 (0=not determined, 3=authorized)
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􁁛  Test run with 0 tests in 0 suites passed after 0.001 seconds.

@@ -1,0 +1,25 @@
+[0/1] Planning build
+Building for production...
+[0/4] Write sources
+[1/4] Write swift-version--58304C5D6DBC2206.txt
+[3/4] Compiling SpeechStressCoreTests AdversarialTests.swift
+[4/6] Compiling SpeechStressPackageTests runner.swift
+[4/6] Write Objects.LinkFileList
+[5/6] Linking SpeechStressPackageTests
+Build complete! (3.41s)
+Test Suite 'Selected tests' started at 2026-10-26 16:37:31.239.
+Test Suite 'SpeechStressPackageTests.xctest' started at 2026-10-26 16:37:31.240.
+Test Suite 'AdversarialTests' started at 2026-10-26 16:37:31.240.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testClipFeaturesCannotDependOnSurroundingRecordingSpeechMask]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:18: error: -[SpeechStressCoreTests.AdversarialTests testClipFeaturesCannotDependOnSurroundingRecordingSpeechMask] : XCTAssertEqual failed: ("Optional([-53.467874871208096, 1.079024698187036e-14, 0.0, 0.02420280612244898, 0.0007810872904283101, 0.0, 1.0, 200.0, 0.0, 0.9800000000000005, 6.186080501070166e-05, 1.852482906871857e-08, 1.669819206596308e-10, 2.392074257157644e-12, 1.9959675077491697e-13, 4.092026321473754e-14, 3.327841570861141e-16, 1.3437622438717455e-18, 5.584201677310115e-20, 8.531065826182644e-21, 5.970618621385044e-21, 2.4417226673285388e-21])") is not equal to ("Optional([-53.467874871208096, 1.079024698187036e-14, 0.0, 0.02420280612244898, 0.0007810872904283101, 1.0, 1.0, 200.0, 0.0, 0.0, 6.186080501070166e-05, 1.852482906871857e-08, 1.669819206596308e-10, 2.392074257157644e-12, 1.9959675077491697e-13, 4.092026321473754e-14, 3.327841570861141e-16, 1.3437622438717455e-18, 5.584201677310115e-20, 8.531065826182644e-21, 5.970618621385044e-21, 2.4417226673285388e-21])") - The same clip must have the same training/inference features regardless of the parent recording's energy threshold
+Test Case '-[SpeechStressCoreTests.AdversarialTests testClipFeaturesCannotDependOnSurroundingRecordingSpeechMask]' failed (0.107 seconds).
+Test Suite 'AdversarialTests' failed at 2026-10-26 16:37:31.347.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.107 (0.107) seconds
+Test Suite 'SpeechStressPackageTests.xctest' failed at 2026-10-26 16:37:31.347.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.107 (0.107) seconds
+Test Suite 'Selected tests' failed at 2026-10-26 16:37:31.347.
+	 Executed 1 test, with 1 failure (0 unexpected) in 0.107 (0.108) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􁁛  Test run with 0 tests in 0 suites passed after 0.001 seconds.

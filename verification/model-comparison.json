@@ -1,0 +1,1770 @@
+{
+  "synthetic_only": true,
+  "warning": "These experiments test implementation behavior. They are not human speech/stress validation. No hyperparameter was selected for the app using these held-out results.",
+  "native_numpy_max_mae_difference": 8.881784197001252e-16,
+  "datasets": 100,
+  "groups": [
+    {
+      "scenario": "camera_informative",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 2.0636673799416254,
+        "ridge_0.1": 2.063667379941625,
+        "ridge_1": 2.063667379941625,
+        "ridge_5": 2.063667379941625,
+        "ridge_20": 2.063667379941625,
+        "ridge_100": 2.063667379941625,
+        "decision_stump": 2.063667379941625
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "features": 7,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 1.3655743202889426e-15,
+        "ridge_0.1": 0.008562935186479308,
+        "ridge_1": 0.08254669519766467,
+        "ridge_5": 0.3558047206795901,
+        "ridge_20": 0.9380306272461931,
+        "ridge_100": 1.664247887049698,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 6.4170890823334045e-15,
+        "ridge_0.1": 0.008562935186478004,
+        "ridge_1": 0.08254669519766313,
+        "ridge_5": 0.35580472067958907,
+        "ridge_20": 0.9380306272461922,
+        "ridge_100": 1.6642478870496973,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "features": 7,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 6.59472476627343e-15,
+        "ridge_0.1": 0.008562935186478004,
+        "ridge_1": 0.08254669519766313,
+        "ridge_5": 0.35580472067958907,
+        "ridge_20": 0.9380306272461922,
+        "ridge_100": 1.6642478870496973,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "constant",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.192303430059035,
+        "ridge_0": 4.234101338502623,
+        "ridge_0.1": 4.225576916375023,
+        "ridge_1": 4.151925909192559,
+        "ridge_5": 3.879896901821316,
+        "ridge_20": 3.302006201984498,
+        "ridge_100": 2.5839954764118285,
+        "decision_stump": 4.149023610709101
+      }
+    },
+    {
+      "scenario": "linear",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 6.4170890823334045e-15,
+        "ridge_0.1": 0.008562935186478004,
+        "ridge_1": 0.08254669519766313,
+        "ridge_5": 0.35580472067958907,
+        "ridge_20": 0.9380306272461922,
+        "ridge_100": 1.6642478870496973,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.4843370741008597,
+        "ridge_0": 2.5230895076704183,
+        "ridge_0.1": 2.5228927088072517,
+        "ridge_1": 2.521192366629491,
+        "ridge_5": 2.514912175597451,
+        "ridge_20": 2.504400712030405,
+        "ridge_100": 2.4914564294952144,
+        "decision_stump": 2.2682290457265744
+      }
+    },
+    {
+      "scenario": "step",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 3.9166666666666665,
+        "ridge_0": 1.5551855210621603,
+        "ridge_0.1": 1.558169878596586,
+        "ridge_1": 1.582255638249164,
+        "ridge_5": 1.6703616055126134,
+        "ridge_20": 2.2459343994221186,
+        "ridge_100": 3.323826184741182,
+        "decision_stump": 0.1
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 1,
+      "mean_held_out_mae": {
+        "constant": 2.201708309227238,
+        "ridge_0": 2.2541489058715465,
+        "ridge_0.1": 2.253787785578956,
+        "ridge_1": 2.2506677062509786,
+        "ridge_5": 2.241552903973905,
+        "ridge_20": 2.223712333302224,
+        "ridge_100": 2.206948207717352,
+        "decision_stump": 2.2794631289791183
+      }
+    }
+  ],
+  "results": [
+    {
+      "scenario": "linear",
+      "seed": 1,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.837474625639079,
+        "ridge_0": 6.716849298982197e-15,
+        "ridge_0.1": 0.007624376039998382,
+        "ridge_1": 0.07349898502556496,
+        "ridge_5": 0.31680596993777393,
+        "ridge_20": 0.8352157389268551,
+        "ridge_100": 1.4818343755153867,
+        "decision_stump": 0.8958808876218967
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 2,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.307239679553978,
+        "ridge_0": 8.992806499463768e-15,
+        "ridge_0.1": 0.009573608628849706,
+        "ridge_1": 0.09228958718215424,
+        "ridge_5": 0.3977999447506816,
+        "ridge_20": 1.0487453088881686,
+        "ridge_100": 1.8606771609306259,
+        "decision_stump": 0.9787696435559735
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 3,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.3569223152716807,
+        "ridge_0": 5.10702591327572e-15,
+        "ridge_0.1": 0.00977976064427949,
+        "ridge_1": 0.0942768926108656,
+        "ridge_5": 0.4063659164261505,
+        "ridge_20": 1.0713283251234909,
+        "ridge_100": 1.900743802638452,
+        "decision_stump": 1.2488835025825415
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 4,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.41465856099576,
+        "ridge_0": 5.384581669432009e-15,
+        "ridge_0.1": 0.010019330128615112,
+        "ridge_1": 0.09658634243983207,
+        "ridge_5": 0.4163204415509949,
+        "ridge_20": 1.0975720731798917,
+        "ridge_100": 1.947305291125613,
+        "decision_stump": 0.9905977330435959
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 5,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.105195386257078,
+        "ridge_0": 7.216449660063518e-15,
+        "ridge_0.1": 0.008735250565380048,
+        "ridge_1": 0.08420781545028105,
+        "ridge_5": 0.36296472176846006,
+        "ridge_20": 0.956906993753216,
+        "ridge_100": 1.6977382147234499,
+        "decision_stump": 1.0166163845366578
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 6,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.8047370088658423,
+        "ridge_0": 5.329070518200751e-15,
+        "ridge_0.1": 0.0074885353064952365,
+        "ridge_1": 0.07218948035463107,
+        "ridge_5": 0.3111615532527297,
+        "ridge_20": 0.8203350040299268,
+        "ridge_100": 1.4554330716660013,
+        "decision_stump": 0.9548598632048423
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 7,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.658677539346711,
+        "ridge_0": 5.995204332975845e-15,
+        "ridge_0.1": 0.006882479416373433,
+        "ridge_1": 0.06634710157386586,
+        "ridge_5": 0.28597888609425814,
+        "ridge_20": 0.7539443360666854,
+        "ridge_100": 1.3376431768925081,
+        "decision_stump": 1.2592206505655463
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 8,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.56660592426153,
+        "ridge_0": 5.329070518200751e-15,
+        "ridge_0.1": 0.010649817113112914,
+        "ridge_1": 0.10266423697045557,
+        "ridge_5": 0.4425182628037072,
+        "ridge_20": 1.1666390564825102,
+        "ridge_100": 2.069843487307684,
+        "decision_stump": 1.3042316100465825
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 9,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.9110002295777286,
+        "ridge_0": 7.327471962526033e-15,
+        "ridge_0.1": 0.007929461533517701,
+        "ridge_1": 0.07644000918310935,
+        "ridge_5": 0.329482798203057,
+        "ridge_20": 0.8686364679898768,
+        "ridge_100": 1.5411292174013942,
+        "decision_stump": 1.0991204350843882
+      }
+    },
+    {
+      "scenario": "linear",
+      "seed": 10,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.6741625296468636,
+        "ridge_0": 6.772360450213455e-15,
+        "ridge_0.1": 0.006946732488158025,
+        "ridge_1": 0.0669665011858716,
+        "ridge_5": 0.2886487120080774,
+        "ridge_20": 0.7609829680213,
+        "ridge_100": 1.3501310722958568,
+        "decision_stump": 0.8962537146991036
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 1,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.8415965828011385,
+        "ridge_0": 2.797678104965244,
+        "ridge_0.1": 2.7978603393131105,
+        "ridge_1": 2.79943484407868,
+        "ridge_5": 2.8052502563162602,
+        "ridge_20": 2.817641049436105,
+        "ridge_100": 2.8330962322522564,
+        "decision_stump": 2.8415965828011385
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 2,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.2559137154849442,
+        "ridge_0": 2.327285239228068,
+        "ridge_0.1": 2.3269890918266443,
+        "ridge_1": 2.3244303782783433,
+        "ridge_5": 2.3149798040999428,
+        "ridge_20": 2.294843637526648,
+        "ridge_100": 2.2697275587900645,
+        "decision_stump": 2.17065698959525
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 3,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.1553118907720803,
+        "ridge_0": 2.088575664197923,
+        "ridge_0.1": 2.0888525780011347,
+        "ridge_1": 2.091245113260889,
+        "ridge_5": 2.1000819101589845,
+        "ridge_20": 2.1189103126407214,
+        "ridge_100": 2.142395201757727,
+        "decision_stump": 2.217068792967971
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 4,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.147141256299152,
+        "ridge_0": 1.8370976968296486,
+        "ridge_0.1": 1.8373867571837974,
+        "ridge_1": 1.8398842386436456,
+        "ridge_5": 1.8732003417311498,
+        "ridge_20": 1.9530643604559492,
+        "ridge_100": 2.0526796956395694,
+        "decision_stump": 1.8656468573397595
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 5,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.1031451258477256,
+        "ridge_0": 2.2351182683072692,
+        "ridge_0.1": 2.2341655835367655,
+        "ridge_1": 2.2259343871196138,
+        "ridge_5": 2.1955325735328928,
+        "ridge_20": 2.1376797066243514,
+        "ridge_100": 2.115399331929754,
+        "decision_stump": 2.475209467365781
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 6,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.3506137887537153,
+        "ridge_0": 2.358013171111276,
+        "ridge_0.1": 2.357982468279917,
+        "ridge_1": 2.357717195816974,
+        "ridge_5": 2.356737415532386,
+        "ridge_20": 2.3546498154942035,
+        "ridge_100": 2.3520459272745335,
+        "decision_stump": 2.3506137887537153
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 7,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.9064724805830786,
+        "ridge_0": 1.9132595953396505,
+        "ridge_0.1": 1.9132314330377562,
+        "ridge_1": 1.9129881107493882,
+        "ridge_5": 1.9120894031402422,
+        "ridge_20": 1.9101745431775725,
+        "ridge_100": 1.9077861156972535,
+        "decision_stump": 1.8234961127676503
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 8,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.0712235437470023,
+        "ridge_0": 2.4651048082688822,
+        "ridge_0.1": 2.4634704461754304,
+        "ridge_1": 2.4493495576880076,
+        "ridge_5": 2.3971942454202826,
+        "ridge_20": 2.2860678698498464,
+        "ridge_100": 2.14745862720285,
+        "decision_stump": 2.22110073482856
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 9,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.491343810517484,
+        "ridge_0": 2.478545825394306,
+        "ridge_0.1": 2.478598929067016,
+        "ridge_1": 2.4790577447992326,
+        "ridge_5": 2.4807523745534743,
+        "ridge_20": 2.4843630913593864,
+        "ridge_100": 2.4888667811388037,
+        "decision_stump": 2.676233282649257
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "seed": 10,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.6943208974660549,
+        "ridge_0": 2.040810685073196,
+        "ridge_0.1": 2.0393402293679914,
+        "ridge_1": 2.0266354920750116,
+        "ridge_5": 1.9797107152534332,
+        "ridge_20": 1.879728946457456,
+        "ridge_100": 1.7600266054907074,
+        "decision_stump": 2.1530086807221016
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 1,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.6398562787055246,
+        "ridge_0": 3.445192377222858,
+        "ridge_0.1": 3.43756800118286,
+        "ridge_1": 3.371693392197294,
+        "ridge_5": 3.1283864072850847,
+        "ridge_20": 2.6099766382960037,
+        "ridge_100": 1.9633580017074719,
+        "decision_stump": 3.5012833360411615
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 2,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.608382488282793,
+        "ridge_0": 4.915622167836773,
+        "ridge_0.1": 4.906048559207921,
+        "ridge_1": 4.8233325806546175,
+        "ridge_5": 4.517822223086089,
+        "ridge_20": 3.8668768589486024,
+        "ridge_100": 3.0549450069061446,
+        "decision_stump": 4.693832536013626
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 3,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.3260226324875664,
+        "ridge_0": 4.68294494775925,
+        "ridge_0.1": 4.673165187114967,
+        "ridge_1": 4.588668055148381,
+        "ridge_5": 4.276579031333096,
+        "ridge_20": 3.611616622635756,
+        "ridge_100": 2.782201145120795,
+        "decision_stump": 4.2530986131358866
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 4,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.41465856099576,
+        "ridge_0": 4.8293171219915205,
+        "ridge_0.1": 4.819297791862905,
+        "ridge_1": 4.732730779551688,
+        "ridge_5": 4.412996680440525,
+        "ridge_20": 3.7317450488116277,
+        "ridge_100": 2.8820118308659066,
+        "decision_stump": 4.606260776643381
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 5,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.3061800973987743,
+        "ridge_0": 4.362581048883825,
+        "ridge_0.1": 4.354048264852767,
+        "ridge_1": 4.2803250108244235,
+        "ridge_5": 4.008029160696747,
+        "ridge_20": 3.427853343663348,
+        "ridge_100": 2.704193184782978,
+        "decision_stump": 4.373079485699719
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 6,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 3.0836126023176242,
+        "ridge_0": 4.8443275740550575,
+        "ridge_0.1": 4.837021702803034,
+        "ridge_1": 4.77389897518556,
+        "ridge_5": 4.540756027203775,
+        "ridge_20": 4.044002586901679,
+        "ridge_100": 3.424396145234547,
+        "decision_stump": 4.766208754672008
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 7,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.6064647428837673,
+        "ridge_0": 3.265142282230481,
+        "ridge_0.1": 3.2582598028141043,
+        "ridge_1": 3.1987951806566124,
+        "ridge_5": 2.9791633961362205,
+        "ridge_20": 2.5111979461637928,
+        "ridge_100": 1.9274991053379698,
+        "decision_stump": 3.917193851392379
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 8,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.4262200484357197,
+        "ridge_0": 4.899086256739046,
+        "ridge_0.1": 4.888436439625931,
+        "ridge_1": 4.796422019768588,
+        "ridge_5": 4.456567993935336,
+        "ridge_20": 3.749612802127933,
+        "ridge_100": 2.895811025552312,
+        "decision_stump": 4.101625227427437
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 9,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.8905362495467537,
+        "ridge_0": 3.8015364791244832,
+        "ridge_0.1": 3.7936070175909653,
+        "ridge_1": 3.725096469941373,
+        "ridge_5": 3.472053680921426,
+        "ridge_20": 2.932900011134606,
+        "ridge_100": 2.2604072617230884,
+        "decision_stump": 4.017512291524096
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "seed": 10,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.621100599536066,
+        "ridge_0": 3.2952631291829326,
+        "ridge_0.1": 3.2883163966947717,
+        "ridge_1": 3.228296627997058,
+        "ridge_5": 3.0066144171748523,
+        "ridge_20": 2.5342801611616297,
+        "ridge_100": 1.9451320568870725,
+        "decision_stump": 3.2601412345413063
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 1,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 2,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 3,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 4,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 5,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 6,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 7,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 8,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 9,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "constant",
+      "seed": 10,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 1,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.837474625639079,
+        "ridge_0": 1.8374746256390793,
+        "ridge_0.1": 1.837474625639079,
+        "ridge_1": 1.837474625639079,
+        "ridge_5": 1.837474625639079,
+        "ridge_20": 1.837474625639079,
+        "ridge_100": 1.837474625639079,
+        "decision_stump": 1.837474625639079
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 1,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.837474625639079,
+        "ridge_0": 1.1657341758564144e-15,
+        "ridge_0.1": 0.007624376039995218,
+        "ridge_1": 0.07349898502556201,
+        "ridge_5": 0.3168059699377713,
+        "ridge_20": 0.8352157389268536,
+        "ridge_100": 1.4818343755153862,
+        "decision_stump": 0.8958808876218967
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 2,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.307239679553978,
+        "ridge_0": 2.307239679553978,
+        "ridge_0.1": 2.307239679553978,
+        "ridge_1": 2.307239679553978,
+        "ridge_5": 2.307239679553978,
+        "ridge_20": 2.307239679553978,
+        "ridge_100": 2.307239679553978,
+        "decision_stump": 2.307239679553978
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 2,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.307239679553978,
+        "ridge_0": 2.1094237467877974e-15,
+        "ridge_0.1": 0.00957360862885509,
+        "ridge_1": 0.09228958718215913,
+        "ridge_5": 0.3977999447506859,
+        "ridge_20": 1.0487453088881717,
+        "ridge_100": 1.8606771609306274,
+        "decision_stump": 0.9787696435559735
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 3,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.3569223152716807,
+        "ridge_0": 2.3569223152716803,
+        "ridge_0.1": 2.3569223152716807,
+        "ridge_1": 2.3569223152716807,
+        "ridge_5": 2.3569223152716807,
+        "ridge_20": 2.3569223152716807,
+        "ridge_100": 2.3569223152716807,
+        "decision_stump": 2.3569223152716807
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 3,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.3569223152716807,
+        "ridge_0": 1.7208456881689926e-15,
+        "ridge_0.1": 0.009779760644281377,
+        "ridge_1": 0.09427689261086819,
+        "ridge_5": 0.40636591642615233,
+        "ridge_20": 1.0713283251234915,
+        "ridge_100": 1.9007438026384524,
+        "decision_stump": 1.2488835025825415
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 4,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.41465856099576,
+        "ridge_0": 2.41465856099576,
+        "ridge_0.1": 2.41465856099576,
+        "ridge_1": 2.41465856099576,
+        "ridge_5": 2.41465856099576,
+        "ridge_20": 2.41465856099576,
+        "ridge_100": 2.41465856099576,
+        "decision_stump": 2.41465856099576
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 4,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.41465856099576,
+        "ridge_0": 1.1102230246251565e-15,
+        "ridge_0.1": 0.010019330128613446,
+        "ridge_1": 0.096586342439831,
+        "ridge_5": 0.41632044155099296,
+        "ridge_20": 1.0975720731798908,
+        "ridge_100": 1.9473052911256126,
+        "decision_stump": 0.9905977330435959
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 5,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.105195386257078,
+        "ridge_0": 2.105195386257078,
+        "ridge_0.1": 2.105195386257078,
+        "ridge_1": 2.105195386257078,
+        "ridge_5": 2.105195386257078,
+        "ridge_20": 2.105195386257078,
+        "ridge_100": 2.105195386257078,
+        "decision_stump": 2.105195386257078
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 5,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.105195386257078,
+        "ridge_0": 1.27675647831893e-15,
+        "ridge_0.1": 0.008735250565381325,
+        "ridge_1": 0.08420781545028237,
+        "ridge_5": 0.362964721768461,
+        "ridge_20": 0.9569069937532166,
+        "ridge_100": 1.6977382147234499,
+        "decision_stump": 1.0166163845366578
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 6,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.8047370088658423,
+        "ridge_0": 1.8047370088658423,
+        "ridge_0.1": 1.8047370088658423,
+        "ridge_1": 1.8047370088658423,
+        "ridge_5": 1.8047370088658423,
+        "ridge_20": 1.8047370088658423,
+        "ridge_100": 1.8047370088658423,
+        "decision_stump": 1.8047370088658423
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 6,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.8047370088658423,
+        "ridge_0": 1.5543122344752192e-15,
+        "ridge_0.1": 0.007488535306496846,
+        "ridge_1": 0.07218948035463356,
+        "ridge_5": 0.3111615532527315,
+        "ridge_20": 0.820335004029928,
+        "ridge_100": 1.4554330716660018,
+        "decision_stump": 0.9548598632048423
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 7,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.658677539346711,
+        "ridge_0": 1.658677539346711,
+        "ridge_0.1": 1.658677539346711,
+        "ridge_1": 1.658677539346711,
+        "ridge_5": 1.658677539346711,
+        "ridge_20": 1.658677539346711,
+        "ridge_100": 1.658677539346711,
+        "decision_stump": 1.658677539346711
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 7,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.658677539346711,
+        "ridge_0": 9.992007221626409e-16,
+        "ridge_0.1": 0.0068824794163753755,
+        "ridge_1": 0.0663471015738677,
+        "ridge_5": 0.2859788860942596,
+        "ridge_20": 0.7539443360666865,
+        "ridge_100": 1.337643176892509,
+        "decision_stump": 1.2592206505655463
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 8,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.56660592426153,
+        "ridge_0": 2.56660592426153,
+        "ridge_0.1": 2.56660592426153,
+        "ridge_1": 2.56660592426153,
+        "ridge_5": 2.56660592426153,
+        "ridge_20": 2.56660592426153,
+        "ridge_100": 2.56660592426153,
+        "decision_stump": 2.56660592426153
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 8,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.56660592426153,
+        "ridge_0": 1.3877787807814457e-15,
+        "ridge_0.1": 0.010649817113117188,
+        "ridge_1": 0.10266423697046033,
+        "ridge_5": 0.442518262803711,
+        "ridge_20": 1.166639056482513,
+        "ridge_100": 2.0698434873076854,
+        "decision_stump": 1.3042316100465825
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 9,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.9110002295777286,
+        "ridge_0": 1.911000229577729,
+        "ridge_0.1": 1.9110002295777286,
+        "ridge_1": 1.9110002295777286,
+        "ridge_5": 1.9110002295777286,
+        "ridge_20": 1.9110002295777286,
+        "ridge_100": 1.9110002295777286,
+        "decision_stump": 1.9110002295777286
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 9,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.9110002295777286,
+        "ridge_0": 1.3322676295501878e-15,
+        "ridge_0.1": 0.007929461533516202,
+        "ridge_1": 0.07644000918310799,
+        "ridge_5": 0.32948279820305576,
+        "ridge_20": 0.8686364679898764,
+        "ridge_100": 1.5411292174013942,
+        "decision_stump": 1.0991204350843882
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 10,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.6741625296468636,
+        "ridge_0": 1.6741625296468636,
+        "ridge_0.1": 1.6741625296468636,
+        "ridge_1": 1.6741625296468636,
+        "ridge_5": 1.6741625296468636,
+        "ridge_20": 1.6741625296468636,
+        "ridge_100": 1.6741625296468636,
+        "decision_stump": 1.6741625296468636
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "seed": 10,
+      "features": 7,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.6741625296468636,
+        "ridge_0": 9.992007221626409e-16,
+        "ridge_0.1": 0.006946732488161023,
+        "ridge_1": 0.06696650118587438,
+        "ridge_5": 0.2886487120080801,
+        "ridge_20": 0.7609829680213018,
+        "ridge_100": 1.350131072295858,
+        "decision_stump": 0.8962537146991036
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 1,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.837474625639079,
+        "ridge_0": 6.716849298982197e-15,
+        "ridge_0.1": 0.007624376039998382,
+        "ridge_1": 0.07349898502556496,
+        "ridge_5": 0.31680596993777393,
+        "ridge_20": 0.8352157389268551,
+        "ridge_100": 1.4818343755153867,
+        "decision_stump": 0.8958808876218967
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 1,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.837474625639079,
+        "ridge_0": 6.8833827526759706e-15,
+        "ridge_0.1": 0.007624376039998382,
+        "ridge_1": 0.07349898502556496,
+        "ridge_5": 0.31680596993777393,
+        "ridge_20": 0.8352157389268551,
+        "ridge_100": 1.4818343755153867,
+        "decision_stump": 0.8958808876218967
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 2,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.307239679553978,
+        "ridge_0": 8.992806499463768e-15,
+        "ridge_0.1": 0.009573608628849706,
+        "ridge_1": 0.09228958718215424,
+        "ridge_5": 0.3977999447506816,
+        "ridge_20": 1.0487453088881686,
+        "ridge_100": 1.8606771609306259,
+        "decision_stump": 0.9787696435559735
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 2,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.307239679553978,
+        "ridge_0": 9.325873406851315e-15,
+        "ridge_0.1": 0.009573608628849706,
+        "ridge_1": 0.09228958718215424,
+        "ridge_5": 0.3977999447506816,
+        "ridge_20": 1.0487453088881686,
+        "ridge_100": 1.8606771609306259,
+        "decision_stump": 0.9787696435559735
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 3,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.3569223152716807,
+        "ridge_0": 5.10702591327572e-15,
+        "ridge_0.1": 0.00977976064427949,
+        "ridge_1": 0.0942768926108656,
+        "ridge_5": 0.4063659164261505,
+        "ridge_20": 1.0713283251234909,
+        "ridge_100": 1.900743802638452,
+        "decision_stump": 1.2488835025825415
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 3,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.3569223152716807,
+        "ridge_0": 5.2735593669694936e-15,
+        "ridge_0.1": 0.00977976064427949,
+        "ridge_1": 0.0942768926108656,
+        "ridge_5": 0.4063659164261505,
+        "ridge_20": 1.0713283251234909,
+        "ridge_100": 1.900743802638452,
+        "decision_stump": 1.2488835025825415
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 4,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.41465856099576,
+        "ridge_0": 5.384581669432009e-15,
+        "ridge_0.1": 0.010019330128615112,
+        "ridge_1": 0.09658634243983207,
+        "ridge_5": 0.4163204415509949,
+        "ridge_20": 1.0975720731798917,
+        "ridge_100": 1.947305291125613,
+        "decision_stump": 0.9905977330435959
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 4,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.41465856099576,
+        "ridge_0": 5.051514762044462e-15,
+        "ridge_0.1": 0.010019330128615112,
+        "ridge_1": 0.09658634243983207,
+        "ridge_5": 0.4163204415509949,
+        "ridge_20": 1.0975720731798917,
+        "ridge_100": 1.947305291125613,
+        "decision_stump": 0.9905977330435959
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 5,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.105195386257078,
+        "ridge_0": 7.216449660063518e-15,
+        "ridge_0.1": 0.008735250565380048,
+        "ridge_1": 0.08420781545028105,
+        "ridge_5": 0.36296472176846006,
+        "ridge_20": 0.956906993753216,
+        "ridge_100": 1.6977382147234499,
+        "decision_stump": 1.0166163845366578
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 5,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.105195386257078,
+        "ridge_0": 7.716050021144838e-15,
+        "ridge_0.1": 0.008735250565380048,
+        "ridge_1": 0.08420781545028105,
+        "ridge_5": 0.36296472176846006,
+        "ridge_20": 0.956906993753216,
+        "ridge_100": 1.6977382147234499,
+        "decision_stump": 1.0166163845366578
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 6,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.8047370088658423,
+        "ridge_0": 5.329070518200751e-15,
+        "ridge_0.1": 0.0074885353064952365,
+        "ridge_1": 0.07218948035463107,
+        "ridge_5": 0.3111615532527297,
+        "ridge_20": 0.8203350040299268,
+        "ridge_100": 1.4554330716660013,
+        "decision_stump": 0.9548598632048423
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 6,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.8047370088658423,
+        "ridge_0": 5.551115123125783e-15,
+        "ridge_0.1": 0.0074885353064952365,
+        "ridge_1": 0.07218948035463107,
+        "ridge_5": 0.3111615532527297,
+        "ridge_20": 0.8203350040299268,
+        "ridge_100": 1.4554330716660013,
+        "decision_stump": 0.9548598632048423
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 7,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.658677539346711,
+        "ridge_0": 5.995204332975845e-15,
+        "ridge_0.1": 0.006882479416373433,
+        "ridge_1": 0.06634710157386586,
+        "ridge_5": 0.28597888609425814,
+        "ridge_20": 0.7539443360666854,
+        "ridge_100": 1.3376431768925081,
+        "decision_stump": 1.2592206505655463
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 7,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.658677539346711,
+        "ridge_0": 5.9396931817445875e-15,
+        "ridge_0.1": 0.006882479416373433,
+        "ridge_1": 0.06634710157386586,
+        "ridge_5": 0.28597888609425814,
+        "ridge_20": 0.7539443360666854,
+        "ridge_100": 1.3376431768925081,
+        "decision_stump": 1.2592206505655463
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 8,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 2.56660592426153,
+        "ridge_0": 5.329070518200751e-15,
+        "ridge_0.1": 0.010649817113112914,
+        "ridge_1": 0.10266423697045557,
+        "ridge_5": 0.4425182628037072,
+        "ridge_20": 1.1666390564825102,
+        "ridge_100": 2.069843487307684,
+        "decision_stump": 1.3042316100465825
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 8,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.56660592426153,
+        "ridge_0": 5.773159728050814e-15,
+        "ridge_0.1": 0.010649817113112914,
+        "ridge_1": 0.10266423697045557,
+        "ridge_5": 0.4425182628037072,
+        "ridge_20": 1.1666390564825102,
+        "ridge_100": 2.069843487307684,
+        "decision_stump": 1.3042316100465825
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 9,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.9110002295777286,
+        "ridge_0": 7.327471962526033e-15,
+        "ridge_0.1": 0.007929461533517701,
+        "ridge_1": 0.07644000918310935,
+        "ridge_5": 0.329482798203057,
+        "ridge_20": 0.8686364679898768,
+        "ridge_100": 1.5411292174013942,
+        "decision_stump": 1.0991204350843882
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 9,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.9110002295777286,
+        "ridge_0": 7.438494264988549e-15,
+        "ridge_0.1": 0.007929461533517701,
+        "ridge_1": 0.07644000918310935,
+        "ridge_5": 0.329482798203057,
+        "ridge_20": 0.8686364679898768,
+        "ridge_100": 1.5411292174013942,
+        "decision_stump": 1.0991204350843882
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 10,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 1.6741625296468636,
+        "ridge_0": 6.772360450213455e-15,
+        "ridge_0.1": 0.006946732488158025,
+        "ridge_1": 0.0669665011858716,
+        "ridge_5": 0.2886487120080774,
+        "ridge_20": 0.7609829680213,
+        "ridge_100": 1.3501310722958568,
+        "decision_stump": 0.8962537146991036
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "seed": 10,
+      "features": 7,
+      "native_ready": false,
+      "mae": {
+        "constant": 1.6741625296468636,
+        "ridge_0": 6.994405055138486e-15,
+        "ridge_0.1": 0.006946732488158025,
+        "ridge_1": 0.0669665011858716,
+        "ridge_5": 0.2886487120080774,
+        "ridge_20": 0.7609829680213,
+        "ridge_100": 1.3501310722958568,
+        "decision_stump": 0.8962537146991036
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 1,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 4.25,
+        "ridge_0": 1.830317780760518,
+        "ridge_0.1": 1.8351712339523845,
+        "ridge_1": 1.8771050695300986,
+        "ridge_5": 2.0145009904112507,
+        "ridge_20": 2.6566497762365993,
+        "ridge_100": 3.684617662535567,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 2,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 4.0,
+        "ridge_0": 1.1398969660629126,
+        "ridge_0.1": 1.1419098417224018,
+        "ridge_1": 1.1852097200690936,
+        "ridge_5": 1.4225717136663205,
+        "ridge_20": 2.1449085697612533,
+        "ridge_100": 3.3417417505604448,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 3,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 3.9166666666666665,
+        "ridge_0": 1.473766799549549,
+        "ridge_0.1": 1.475604558334267,
+        "ridge_1": 1.489322244939011,
+        "ridge_5": 1.5033323710262598,
+        "ridge_20": 2.021440963398052,
+        "ridge_100": 3.244167223571352,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 4,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 4.0,
+        "ridge_0": 1.2857363939105615,
+        "ridge_0.1": 1.2828218583894946,
+        "ridge_1": 1.257640271487473,
+        "ridge_5": 1.291919390951375,
+        "ridge_20": 2.0879686930143078,
+        "ridge_100": 3.3215372781663675,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 5,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 3.8333333333333335,
+        "ridge_0": 1.3182251236401996,
+        "ridge_0.1": 1.3234745352986768,
+        "ridge_1": 1.3688294520279247,
+        "ridge_5": 1.5059618814659037,
+        "ridge_20": 2.2045905237152295,
+        "ridge_100": 3.2553923363720707,
+        "decision_stump": 1.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 6,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 3.1666666666666665,
+        "ridge_0": 1.3899855638574214,
+        "ridge_0.1": 1.3919738265326476,
+        "ridge_1": 1.3928627687774722,
+        "ridge_5": 1.374805311863355,
+        "ridge_20": 1.7293815525924607,
+        "ridge_100": 2.6566622713500134,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 7,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 4.166666666666667,
+        "ridge_0": 2.1842227589928505,
+        "ridge_0.1": 2.1863974916664626,
+        "ridge_1": 2.2113039083010184,
+        "ridge_5": 2.4001109954217146,
+        "ridge_20": 2.8911812851777534,
+        "ridge_100": 3.71407507968673,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 8,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 4.166666666666667,
+        "ridge_0": 1.4389612284314846,
+        "ridge_0.1": 1.441807862338408,
+        "ridge_1": 1.4358367224267525,
+        "ridge_5": 1.3348132764404406,
+        "ridge_20": 2.063605679184841,
+        "ridge_100": 3.4204192194956966,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 9,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 4.0,
+        "ridge_0": 1.8144636137680183,
+        "ridge_0.1": 1.8204201962835038,
+        "ridge_1": 1.8718850692172972,
+        "ridge_5": 1.9936790443944195,
+        "ridge_20": 2.4381263903051527,
+        "ridge_100": 3.445786783656667,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "step",
+      "seed": 10,
+      "features": 5,
+      "native_ready": true,
+      "mae": {
+        "constant": 3.6666666666666665,
+        "ridge_0": 1.6762789816480896,
+        "ridge_0.1": 1.6821173814476125,
+        "ridge_1": 1.732561155715498,
+        "ridge_5": 1.8619210794850918,
+        "ridge_20": 2.2214905608355338,
+        "ridge_100": 3.1538622420169093,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 1,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.4313714656735623,
+        "ridge_0": 2.451970570892065,
+        "ridge_0.1": 2.4518850974264277,
+        "ridge_1": 2.451146606683325,
+        "ridge_5": 2.4484190010268057,
+        "ridge_20": 2.442607341247291,
+        "ridge_100": 2.4353583892642403,
+        "decision_stump": 2.3418345465139367
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 2,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.0545591081336405,
+        "ridge_0": 2.203561812218711,
+        "ridge_0.1": 2.20258353990078,
+        "ridge_1": 2.1941312670738484,
+        "ridge_5": 2.1629129107322314,
+        "ridge_20": 2.1250927792779035,
+        "ridge_100": 2.0795871849912824,
+        "decision_stump": 2.2739551951630435
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 3,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 3.2269747976930367,
+        "ridge_0": 3.2119792301167407,
+        "ridge_0.1": 3.2120414523888425,
+        "ridge_1": 3.212579052819793,
+        "ridge_5": 3.2145646728023096,
+        "ridge_20": 3.2187953971968755,
+        "ridge_100": 3.2240724297750436,
+        "decision_stump": 2.9628525485702757
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 4,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.3629940537204535,
+        "ridge_0": 2.3801269900083732,
+        "ridge_0.1": 2.380055898986433,
+        "ridge_1": 2.379441672556858,
+        "ridge_5": 2.3771730354759746,
+        "ridge_20": 2.372339291695683,
+        "ridge_100": 2.366310105905212,
+        "decision_stump": 2.5674282444535517
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 5,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.222636268956184,
+        "ridge_0": 2.2368109000718204,
+        "ridge_0.1": 2.236752084175075,
+        "ridge_1": 2.236243914827195,
+        "ridge_5": 2.234366998155331,
+        "ridge_20": 2.230367885928349,
+        "ridge_100": 2.225379745946307,
+        "decision_stump": 1.5984643780993169
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 6,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.8461442470421,
+        "ridge_0": 2.7517059378286404,
+        "ridge_0.1": 2.7520977980328456,
+        "ridge_1": 2.755483470197179,
+        "ridge_5": 2.7679884049344095,
+        "ridge_20": 2.7946324420165767,
+        "ridge_100": 2.8278658646136887,
+        "decision_stump": 1.7918551106230816
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 7,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.0758000060131163,
+        "ridge_0": 2.26269172534793,
+        "ridge_0.1": 2.2619162410353364,
+        "ridge_1": 2.255216056574537,
+        "ridge_5": 2.2304690151177895,
+        "ridge_20": 2.1777409438321054,
+        "ridge_100": 2.111972596852113,
+        "decision_stump": 2.2931488204916914
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 8,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.709328385813107,
+        "ridge_0": 2.6855539690423367,
+        "ridge_0.1": 2.68565261807458,
+        "ridge_1": 2.6865049457131676,
+        "ridge_5": 2.689653006416607,
+        "ridge_20": 2.696360522119959,
+        "ridge_100": 2.7047268857929576,
+        "decision_stump": 2.4627366374083364
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 9,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.7250814054855352,
+        "ridge_0": 2.8414420451909383,
+        "ridge_0.1": 2.840959220959796,
+        "ridge_1": 2.8367876196027226,
+        "ridge_5": 2.821379865931386,
+        "ridge_20": 2.7885508453248464,
+        "ridge_100": 2.7476028196220654,
+        "decision_stump": 2.3822327034767095
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "seed": 10,
+      "features": 5,
+      "native_ready": false,
+      "mae": {
+        "constant": 2.1884810024778565,
+        "ridge_0": 2.205051895986628,
+        "ridge_0.1": 2.204983137092401,
+        "ridge_1": 2.2043890602462772,
+        "ridge_5": 2.2021948453816673,
+        "ridge_20": 2.1975196716644594,
+        "ridge_100": 2.1916882721892317,
+        "decision_stump": 2.007782272465801
+      }
+    }
+  ]
+}

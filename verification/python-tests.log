@@ -1,0 +1,18 @@
+test_coreml_random_inputs_match_numpy_for_multiclass_model (test_adversarial.AdversarialDetectorTests.test_coreml_random_inputs_match_numpy_for_multiclass_model) ... scikit-learn version 1.9.0 is not supported. Minimum required version: 0.17. Maximum required version: 1.5.1. Disabling scikit-learn conversion API.
+ok
+test_held_out_changes_do_not_change_scaler_or_fit (test_adversarial.AdversarialDetectorTests.test_held_out_changes_do_not_change_scaler_or_fit) ... ok
+test_invalid_labels_vectors_groups_and_empty_manifest_fail (test_adversarial.AdversarialDetectorTests.test_invalid_labels_vectors_groups_and_empty_manifest_fail) ... ok
+test_split_is_order_invariant_and_groups_never_cross (test_adversarial.AdversarialDetectorTests.test_split_is_order_invariant_and_groups_never_cross) ... ok
+test_three_class_training_and_confusion_counts (test_adversarial.AdversarialDetectorTests.test_three_class_training_and_confusion_counts) ... ok
+test_training_class_absent_from_earlier_groups_fails (test_adversarial.AdversarialDetectorTests.test_training_class_absent_from_earlier_groups_fails) ... ok
+test_waveform_format_silence_clipping_noise_and_three_second_bound (test_adversarial.AdversarialDetectorTests.test_waveform_format_silence_clipping_noise_and_three_second_bound) ... ok
+test_zero_steps_cannot_silently_export_untrained_weights (test_adversarial.AdversarialDetectorTests.test_zero_steps_cannot_silently_export_untrained_weights) ... ok
+test_coreml_export_and_native_prediction_parity (test_pipeline.DetectorPipelineTests.test_coreml_export_and_native_prediction_parity) ... ok
+test_insufficient_groups_fail (test_pipeline.DetectorPipelineTests.test_insufficient_groups_fail) ... ok
+test_optional_native_feature_parity (test_pipeline.DetectorPipelineTests.test_optional_native_feature_parity) ... ok
+test_waveform_training_group_isolation_and_serialization (test_pipeline.DetectorPipelineTests.test_waveform_training_group_isolation_and_serialization) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 1.865s
+
+OK

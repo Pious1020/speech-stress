@@ -1,0 +1,168 @@
+{
+  "synthetic_only": true,
+  "warning": "These experiments test implementation behavior. They are not human speech/stress validation. No hyperparameter was selected for the app using these held-out results.",
+  "native_numpy_max_mae_difference": 8.881784197001252e-16,
+  "datasets": 100,
+  "groups": [
+    {
+      "scenario": "camera_informative",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 2.0636673799416254,
+        "ridge_0.1": 2.063667379941625,
+        "ridge_1": 2.063667379941625,
+        "ridge_5": 2.063667379941625,
+        "ridge_20": 2.063667379941625,
+        "ridge_100": 2.063667379941625,
+        "decision_stump": 2.063667379941625
+      }
+    },
+    {
+      "scenario": "camera_informative",
+      "features": 7,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 1.3655743202889426e-15,
+        "ridge_0.1": 0.008562935186479308,
+        "ridge_1": 0.08254669519766467,
+        "ridge_5": 0.3558047206795901,
+        "ridge_20": 0.9380306272461931,
+        "ridge_100": 1.664247887049698,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 6.4170890823334045e-15,
+        "ridge_0.1": 0.008562935186478004,
+        "ridge_1": 0.08254669519766313,
+        "ridge_5": 0.35580472067958907,
+        "ridge_20": 0.9380306272461922,
+        "ridge_100": 1.6642478870496973,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "camera_redundant",
+      "features": 7,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 6.59472476627343e-15,
+        "ridge_0.1": 0.008562935186478004,
+        "ridge_1": 0.08254669519766313,
+        "ridge_5": 0.35580472067958907,
+        "ridge_20": 0.9380306272461922,
+        "ridge_100": 1.6642478870496973,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "constant",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 0.0,
+        "ridge_0": 0.0,
+        "ridge_0.1": 0.0,
+        "ridge_1": 0.0,
+        "ridge_5": 0.0,
+        "ridge_20": 0.0,
+        "ridge_100": 0.0,
+        "decision_stump": 0.0
+      }
+    },
+    {
+      "scenario": "later_drift",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.192303430059035,
+        "ridge_0": 4.234101338502623,
+        "ridge_0.1": 4.225576916375023,
+        "ridge_1": 4.151925909192559,
+        "ridge_5": 3.879896901821316,
+        "ridge_20": 3.302006201984498,
+        "ridge_100": 2.5839954764118285,
+        "decision_stump": 4.149023610709101
+      }
+    },
+    {
+      "scenario": "linear",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 2.063667379941625,
+        "ridge_0": 6.4170890823334045e-15,
+        "ridge_0.1": 0.008562935186478004,
+        "ridge_1": 0.08254669519766313,
+        "ridge_5": 0.35580472067958907,
+        "ridge_20": 0.9380306272461922,
+        "ridge_100": 1.6642478870496973,
+        "decision_stump": 1.0644434424941127
+      }
+    },
+    {
+      "scenario": "nonlinear",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 0,
+      "mean_held_out_mae": {
+        "constant": 2.4843370741008597,
+        "ridge_0": 2.5230895076704183,
+        "ridge_0.1": 2.5228927088072517,
+        "ridge_1": 2.521192366629491,
+        "ridge_5": 2.514912175597451,
+        "ridge_20": 2.504400712030405,
+        "ridge_100": 2.4914564294952144,
+        "decision_stump": 2.2682290457265744
+      }
+    },
+    {
+      "scenario": "step",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 10,
+      "mean_held_out_mae": {
+        "constant": 3.9166666666666665,
+        "ridge_0": 1.5551855210621603,
+        "ridge_0.1": 1.558169878596586,
+        "ridge_1": 1.582255638249164,
+        "ridge_5": 1.6703616055126134,
+        "ridge_20": 2.2459343994221186,
+        "ridge_100": 3.323826184741182,
+        "decision_stump": 0.1
+      }
+    },
+    {
+      "scenario": "unrelated",
+      "features": 5,
+      "datasets": 10,
+      "native_enabled": 1,
+      "mean_held_out_mae": {
+        "constant": 2.201708309227238,
+        "ridge_0": 2.2541489058715465,
+        "ridge_0.1": 2.253787785578956,
+        "ridge_1": 2.2506677062509786,
+        "ridge_5": 2.241552903973905,
+        "ridge_20": 2.223712333302224,
+        "ridge_100": 2.206948207717352,
+        "decision_stump": 2.2794631289791183
+      }
+    }
+  ]
+}

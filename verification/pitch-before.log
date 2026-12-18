@@ -1,0 +1,28 @@
+[0/1] Planning build
+Building for production...
+[0/5] Write sources
+[2/5] Write swift-version--58304C5D6DBC2206.txt
+[4/6] Compiling NativePipelineTests AdversarialNativeTests.swift
+[5/7] Compiling SpeechStressCoreTests AdversarialTests.swift
+[6/8] Compiling SpeechStressPackageTests runner.swift
+[6/8] Write Objects.LinkFileList
+[7/8] Linking SpeechStressPackageTests
+Build complete! (3.99s)
+Test Suite 'Selected tests' started at 2026-10-26 16:41:14.010.
+Test Suite 'SpeechStressPackageTests.xctest' started at 2026-10-26 16:41:14.011.
+Test Suite 'AdversarialTests' started at 2026-10-26 16:41:14.011.
+Test Case '-[SpeechStressCoreTests.AdversarialTests testPitchSweepIncludesDeclaredLowerAndUpperBoundaries]' started.
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:24: error: -[SpeechStressCoreTests.AdversarialTests testPitchSweepIncludesDeclaredLowerAndUpperBoundaries] : XCTAssertGreaterThan failed: ("0") is not greater than ("30") - 60.0 Hz should be measurable
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:25: error: -[SpeechStressCoreTests.AdversarialTests testPitchSweepIncludesDeclaredLowerAndUpperBoundaries] : XCTAssertEqualWithAccuracy failed: ("0.0") is not equal to ("60.0") +/- ("2.4") - Boundary/octave error at 60.0 Hz
+/Users/piousvir/Developer/work_4/Tests/SpeechStressCoreTests/AdversarialTests.swift:25: error: -[SpeechStressCoreTests.AdversarialTests testPitchSweepIncludesDeclaredLowerAndUpperBoundaries] : XCTAssertEqualWithAccuracy failed: ("200.0") is not equal to ("400.0") +/- ("16.0") - Boundary/octave error at 400.0 Hz
+Test Case '-[SpeechStressCoreTests.AdversarialTests testPitchSweepIncludesDeclaredLowerAndUpperBoundaries]' failed (0.116 seconds).
+Test Suite 'AdversarialTests' failed at 2026-10-26 16:41:14.127.
+	 Executed 1 test, with 3 failures (0 unexpected) in 0.116 (0.116) seconds
+Test Suite 'SpeechStressPackageTests.xctest' failed at 2026-10-26 16:41:14.127.
+	 Executed 1 test, with 3 failures (0 unexpected) in 0.116 (0.116) seconds
+Test Suite 'Selected tests' failed at 2026-10-26 16:41:14.127.
+	 Executed 1 test, with 3 failures (0 unexpected) in 0.116 (0.117) seconds
+􀟈  Test run started.
+􀄵  Testing Library Version: 1902
+􀄵  Target Platform: arm64e-apple-macos14.0
+􁁛  Test run with 0 tests in 0 suites passed after 0.001 seconds.

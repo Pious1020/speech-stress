@@ -1,0 +1,3 @@
+Audit directory: /var/folders/6n/tf7w3nq919v133prybcclmvm0000gn/T//speechstress-audit.ObiOqB
+Audit passed. Logs and synthetic model comparisons: /var/folders/6n/tf7w3nq919v133prybcclmvm0000gn/T//speechstress-audit.ObiOqB
+Any copied real media remain private in /var/folders/6n/tf7w3nq919v133prybcclmvm0000gn/T//speechstress-audit.ObiOqB/real-snapshot; remove that audit directory when finished.
